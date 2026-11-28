@@ -14,27 +14,30 @@ declare(strict_types=1);
 namespace Ergebnis\PhpCsFixer\Config\RuleSet;
 
 use Ergebnis\PhpCsFixer;
-
+use Ergebnis\PhpCsFixer\Config\Fixers;
+use Ergebnis\PhpCsFixer\Config\Name;
+use Ergebnis\PhpCsFixer\Config\PhpVersion;
+use Ergebnis\PhpCsFixer\Config\Rules;
 
 final class Custom
 {
     public static function create(): PhpCsFixer\Config\RuleSet
     {
-        $phpVersion = PhpCsFixer\Config\PhpVersion::create(
-            PhpCsFixer\Config\PhpVersion\Major::fromInt(8),
-            PhpCsFixer\Config\PhpVersion\Minor::fromInt(1),
-            PhpCsFixer\Config\PhpVersion\Patch::fromInt(0),
+        $phpVersion = PhpVersion::create(
+            PhpVersion\Major::fromInt(8),
+            PhpVersion\Minor::fromInt(1),
+            PhpVersion\Patch::fromInt(0),
         );
 
         return PhpCsFixer\Config\RuleSet::create(
-            PhpCsFixer\Config\Fixers::empty(),
-            PhpCsFixer\Config\Name::fromString(\sprintf(
+            Fixers::empty(),
+            Name::fromString(\sprintf(
                 'custom (PHP %d.%d)',
                 $phpVersion->major()->toInt(),
                 $phpVersion->minor()->toInt(),
             )),
             $phpVersion,
-            PhpCsFixer\Config\Rules::fromArray([
+            Rules::fromArray([
                 'align_multiline_comment' => false,
                 'array_indentation' => false,
                 'array_push' => false,

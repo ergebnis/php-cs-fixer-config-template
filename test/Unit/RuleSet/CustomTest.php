@@ -13,39 +13,44 @@ declare(strict_types=1);
 
 namespace Ergebnis\PhpCsFixer\Config\Test\Unit\RuleSet;
 
-use Ergebnis\PhpCsFixer;
+use Ergebnis\PhpCsFixer\Config\Factory;
+use Ergebnis\PhpCsFixer\Config\Fixers;
+use Ergebnis\PhpCsFixer\Config\Name;
+use Ergebnis\PhpCsFixer\Config\PhpVersion;
+use Ergebnis\PhpCsFixer\Config\Rules;
+use Ergebnis\PhpCsFixer\Config\RuleSet;
 use PHPUnit\Framework;
 
-#[Framework\Attributes\CoversClass(PhpCsFixer\Config\RuleSet\Custom::class)]
-#[Framework\Attributes\UsesClass(PhpCsFixer\Config\Factory::class)]
-#[Framework\Attributes\UsesClass(PhpCsFixer\Config\Fixers::class)]
-#[Framework\Attributes\UsesClass(PhpCsFixer\Config\Name::class)]
-#[Framework\Attributes\UsesClass(PhpCsFixer\Config\PhpVersion::class)]
-#[Framework\Attributes\UsesClass(PhpCsFixer\Config\PhpVersion\Major::class)]
-#[Framework\Attributes\UsesClass(PhpCsFixer\Config\PhpVersion\Minor::class)]
-#[Framework\Attributes\UsesClass(PhpCsFixer\Config\PhpVersion\Patch::class)]
-#[Framework\Attributes\UsesClass(PhpCsFixer\Config\Rules::class)]
-#[Framework\Attributes\UsesClass(PhpCsFixer\Config\RuleSet::class)]
+#[Framework\Attributes\CoversClass(RuleSet\Custom::class)]
+#[Framework\Attributes\UsesClass(Factory::class)]
+#[Framework\Attributes\UsesClass(Fixers::class)]
+#[Framework\Attributes\UsesClass(Name::class)]
+#[Framework\Attributes\UsesClass(PhpVersion::class)]
+#[Framework\Attributes\UsesClass(PhpVersion\Major::class)]
+#[Framework\Attributes\UsesClass(PhpVersion\Minor::class)]
+#[Framework\Attributes\UsesClass(PhpVersion\Patch::class)]
+#[Framework\Attributes\UsesClass(Rules::class)]
+#[Framework\Attributes\UsesClass(RuleSet::class)]
 final class CustomTest extends ExplicitRuleSetTestCase
 {
-    protected static function createRuleSet(): PhpCsFixer\Config\RuleSet
+    protected static function createRuleSet(): RuleSet
     {
-        return PhpCsFixer\Config\RuleSet\Custom::create();
+        return RuleSet\Custom::create();
     }
 
-    protected function expectedCustomFixers(): PhpCsFixer\Config\Fixers
+    protected function expectedCustomFixers(): Fixers
     {
-        return PhpCsFixer\Config\Fixers::empty();
+        return Fixers::empty();
     }
 
-    protected function expectedName(): PhpCsFixer\Config\Name
+    protected function expectedName(): Name
     {
-        return PhpCsFixer\Config\Name::fromString('custom (PHP 8.1)');
+        return Name::fromString('custom (PHP 8.1)');
     }
 
-    protected function expectedRules(): PhpCsFixer\Config\Rules
+    protected function expectedRules(): Rules
     {
-        return PhpCsFixer\Config\Rules::fromArray([
+        return Rules::fromArray([
             'align_multiline_comment' => false,
             'array_indentation' => false,
             'array_push' => false,
@@ -331,12 +336,12 @@ final class CustomTest extends ExplicitRuleSetTestCase
         ]);
     }
 
-    protected function expectedPhpVersion(): PhpCsFixer\Config\PhpVersion
+    protected function expectedPhpVersion(): PhpVersion
     {
-        return PhpCsFixer\Config\PhpVersion::create(
-            PhpCsFixer\Config\PhpVersion\Major::fromInt(8),
-            PhpCsFixer\Config\PhpVersion\Minor::fromInt(1),
-            PhpCsFixer\Config\PhpVersion\Patch::fromInt(0),
+        return PhpVersion::create(
+            PhpVersion\Major::fromInt(8),
+            PhpVersion\Minor::fromInt(1),
+            PhpVersion\Patch::fromInt(0),
         );
     }
 }
