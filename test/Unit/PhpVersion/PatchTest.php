@@ -50,7 +50,7 @@ final class PatchTest extends Framework\TestCase
     /**
      * @return \Generator<string, array{0: int}>
      */
-    public static function provideValueGreaterThanNinetyNine(): \Generator
+    public static function provideValueGreaterThanNinetyNine(): iterable
     {
         $values = [
             'int-greater-than-one-hundred' => self::faker()->numberBetween(101, 999),
@@ -75,7 +75,7 @@ final class PatchTest extends Framework\TestCase
     /**
      * @return \Generator<string, array{0: int}>
      */
-    public static function provideValidValue(): \Generator
+    public static function provideValidValue(): iterable
     {
         $values = [
             'int-greater-than-one-less-than-ninetynine' => self::faker()->numberBetween(1, 99),

@@ -97,7 +97,7 @@ final class FactoryTest extends Framework\TestCase
     /**
      * @return \Generator<string, array{0: PhpVersion}>
      */
-    public static function provideTargetPhpVersionLessThanOrEqualToCurrentPhpVersion(): \Generator
+    public static function provideTargetPhpVersionLessThanOrEqualToCurrentPhpVersion(): iterable
     {
         $values = [
             'current-php-version' => PhpVersion::fromInt(\PHP_VERSION_ID),
