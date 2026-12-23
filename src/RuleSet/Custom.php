@@ -13,15 +13,15 @@ declare(strict_types=1);
 
 namespace Ergebnis\PhpCsFixer\Config\RuleSet;
 
-use Ergebnis\PhpCsFixer;
 use Ergebnis\PhpCsFixer\Config\Fixers;
 use Ergebnis\PhpCsFixer\Config\Name;
 use Ergebnis\PhpCsFixer\Config\PhpVersion;
+use Ergebnis\PhpCsFixer\Config\RuleSet;
 use Ergebnis\PhpCsFixer\Config\Rules;
 
 final class Custom
 {
-    public static function create(): PhpCsFixer\Config\RuleSet
+    public static function create(): RuleSet
     {
         $phpVersion = PhpVersion::create(
             PhpVersion\Major::fromInt(8),
@@ -29,7 +29,7 @@ final class Custom
             PhpVersion\Patch::fromInt(0),
         );
 
-        return PhpCsFixer\Config\RuleSet::create(
+        return RuleSet::create(
             Fixers::empty(),
             Name::fromString(\sprintf(
                 'custom (PHP %d.%d)',
