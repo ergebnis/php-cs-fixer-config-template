@@ -25,13 +25,13 @@ parameters:
 			path: test/Unit/RuleSet/AbstractRuleSetTestCase.php
 
 		-
-			message: '#^Class "Ergebnis\\PhpCsFixer\\Config\\Test\\Unit\\RuleSet\\CustomTest" is not allowed to extend "Ergebnis\\PhpCsFixer\\Config\\Test\\Unit\\RuleSet\\ExplicitRuleSetTestCase"\.$#'
+			message: '#^Class Ergebnis\\PhpCsFixer\\Config\\Test\\Unit\\RuleSet\\CustomTest is not allowed to extend Ergebnis\\PhpCsFixer\\Config\\Test\\Unit\\RuleSet\\ExplicitRuleSetTestCase\.$#'
 			identifier: ergebnis.noExtends
 			count: 1
 			path: test/Unit/RuleSet/CustomTest.php
 
 		-
-			message: '#^Class "Ergebnis\\PhpCsFixer\\Config\\Test\\Unit\\RuleSet\\ExplicitRuleSetTestCase" is not allowed to extend "Ergebnis\\PhpCsFixer\\Config\\Test\\Unit\\RuleSet\\AbstractRuleSetTestCase"\.$#'
+			message: '#^Class Ergebnis\\PhpCsFixer\\Config\\Test\\Unit\\RuleSet\\ExplicitRuleSetTestCase is not allowed to extend Ergebnis\\PhpCsFixer\\Config\\Test\\Unit\\RuleSet\\AbstractRuleSetTestCase\.$#'
 			identifier: ergebnis.noExtends
 			count: 1
 			path: test/Unit/RuleSet/ExplicitRuleSetTestCase.php
