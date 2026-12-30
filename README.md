@@ -60,7 +60,7 @@ All configuration examples use the caching feature, and if you want to use it as
 
 ### Configuring a rule set with header
 
-:bulb: Optionally specify a header:
+💡 Optionally specify a header:
 
 ```diff
  <?php
@@ -109,7 +109,7 @@ This will enable and configure the [`HeaderCommentFixer`](https://github.com/Fri
 
 ### Configuring a rule set that overrides rules
 
-:bulb: Optionally override rules from a rule set by passing a set of rules to be merged in:
+💡 Optionally override rules from a rule set by passing a set of rules to be merged in:
 
 ```diff
  <?php
@@ -135,7 +135,7 @@ This will enable and configure the [`HeaderCommentFixer`](https://github.com/Fri
 
 ### Configuring a rule set that registers and configures rules for custom fixers
 
-:bulb: Optionally register and configure rules for custom fixers:
+💡 Optionally register and configure rules for custom fixers:
 
 ```diff
  <?php
