@@ -13,12 +13,12 @@ declare(strict_types=1);
 
 namespace Ergebnis\PhpCsFixer\Config;
 
-final class PhpVersion
+final readonly class PhpVersion
 {
     private function __construct(
-        private readonly PhpVersion\Major $major,
-        private readonly PhpVersion\Minor $minor,
-        private readonly PhpVersion\Patch $patch,
+        private PhpVersion\Major $major,
+        private PhpVersion\Minor $minor,
+        private PhpVersion\Patch $patch,
     ) {
     }
 

@@ -13,12 +13,12 @@ declare(strict_types=1);
 
 namespace Ergebnis\PhpCsFixer\Config;
 
-final class Rules
+final readonly class Rules
 {
     /**
      * @param array<string, array<string, mixed>|bool> $value
      */
-    private function __construct(private readonly array $value)
+    private function __construct(private array $value)
     {
     }
 

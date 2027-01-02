@@ -13,9 +13,9 @@ declare(strict_types=1);
 
 namespace Ergebnis\PhpCsFixer\Config\PhpVersion;
 
-final class Minor
+final readonly class Minor
 {
-    private function __construct(private readonly int $value)
+    private function __construct(private int $value)
     {
     }
 

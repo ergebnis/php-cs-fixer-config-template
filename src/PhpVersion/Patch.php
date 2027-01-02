@@ -13,9 +13,9 @@ declare(strict_types=1);
 
 namespace Ergebnis\PhpCsFixer\Config\PhpVersion;
 
-final class Patch
+final readonly class Patch
 {
-    private function __construct(private readonly int $value)
+    private function __construct(private int $value)
     {
     }
 

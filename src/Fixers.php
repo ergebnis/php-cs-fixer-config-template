@@ -15,12 +15,12 @@ namespace Ergebnis\PhpCsFixer\Config;
 
 use PhpCsFixer\Fixer;
 
-final class Fixers
+final readonly class Fixers
 {
     /**
      * @var list<Fixer\FixerInterface>
      */
-    private readonly array $value;
+    private array $value;
 
     private function __construct(Fixer\FixerInterface ...$value)
     {
