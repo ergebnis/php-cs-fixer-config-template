@@ -25,7 +25,7 @@ final class Custom
     {
         $phpVersion = PhpVersion::create(
             PhpVersion\Major::fromInt(8),
-            PhpVersion\Minor::fromInt(2),
+            PhpVersion\Minor::fromInt(3),
             PhpVersion\Patch::fromInt(0),
         );
 
