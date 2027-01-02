@@ -13,9 +13,9 @@ declare(strict_types=1);
 
 namespace Ergebnis\PhpCsFixer\Config;
 
-final class Name
+final readonly class Name
 {
-    private function __construct(private readonly string $value)
+    private function __construct(private string $value)
     {
     }
 
