@@ -45,7 +45,7 @@ final class CustomTest extends ExplicitRuleSetTestCase
 
     protected function expectedName(): Name
     {
-        return Name::fromString('custom (PHP 8.1)');
+        return Name::fromString('custom (PHP 8.2)');
     }
 
     protected function expectedRules(): Rules
@@ -354,7 +354,7 @@ final class CustomTest extends ExplicitRuleSetTestCase
     {
         return PhpVersion::create(
             PhpVersion\Major::fromInt(8),
-            PhpVersion\Minor::fromInt(1),
+            PhpVersion\Minor::fromInt(2),
             PhpVersion\Patch::fromInt(0),
         );
     }
